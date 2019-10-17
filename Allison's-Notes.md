@@ -10,3 +10,15 @@ __Notes on Animations__
 - Animations and character designs were done using Piskel.
 - Not many issues were encountered during the Piskel portion of the design.
 -- Good to note is that increasing the frame size is preferable to moving the whole character, in order to create more space for motion.
+
+
+__Notes on File Design__
+
+- Somehow this was much more difficult than expected, as most tutorials either used Phaser v2, or were using ES6, while the original demo project used ES5. Tons of incompatibility and difficulties.
+- Finally figured out a basic file structure using the resources listed in the Report.
+
+
+
+__Issues__
+- Different scenes overlap(?) -> When we include more than once scene, the background no longer displayed, so that will need to be figured out.
+
