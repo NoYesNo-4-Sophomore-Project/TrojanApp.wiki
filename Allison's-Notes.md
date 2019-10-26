@@ -22,3 +22,6 @@ __Notes on File Design__
 __Issues__
 - Different scenes overlap(?) -> When we include more than once scene, the background no longer displayed, so that will need to be figured out.
 
+__Resolved__
+- Character was fuzzy; fixed by setting `pixelArt:true,` in the config file
+
