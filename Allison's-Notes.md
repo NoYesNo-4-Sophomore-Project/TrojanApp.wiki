@@ -21,6 +21,7 @@ __Notes on File Design__
 
 __Issues__
 - Different scenes overlap(?) -> When we include more than once scene, the background no longer displayed, so that will need to be figured out.
+- The colliders for the characters are too large, even though that's the size if the animation frame. 
 
 __Resolved__
 - Character was fuzzy; fixed by setting `pixelArt:true,` in the config file
